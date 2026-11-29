@@ -1,6 +1,6 @@
 package io.github.jfglzs.aca.mixin.rule.mapItemLeakFix;
 
-//? if >=26.1
+//? if >=26.1 {
 import io.github.jfglzs.aca.AcaSetting;
 import net.minecraft.world.entity.decoration.ItemFrame;
 import net.minecraft.world.entity.player.Player;
@@ -27,7 +27,7 @@ public class MapItemSavedData_Mixin {
     @Shadow
     @Final
     private Map<Player, MapItemSavedData.HoldingPlayer> carriedByPlayers;
-    
+
     @Unique private int aca$age = 1;
 
     @Inject(
