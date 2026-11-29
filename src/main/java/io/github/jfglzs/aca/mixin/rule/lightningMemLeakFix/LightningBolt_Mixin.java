@@ -30,6 +30,6 @@ public class LightningBolt_Mixin {
     }
 }
 //?} else {
-//org.spongepowered.asm.mixin.Mixin(LightningBolt.class)
+//@org.spongepowered.asm.mixin.Mixin(io.github.jfglzs.aca.utils.DummyClass.class)
 //public class LightningBolt_Mixin {}
 //?}

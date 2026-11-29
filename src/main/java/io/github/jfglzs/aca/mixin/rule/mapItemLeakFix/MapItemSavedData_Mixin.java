@@ -57,7 +57,7 @@ public class MapItemSavedData_Mixin {
     }
 }
 //?} else {
-//org.spongepowered.asm.mixin.Mixin(MapItemSavedData.class)
+//@org.spongepowered.asm.mixin.Mixin(io.github.jfglzs.aca.utils.DummyClass.class)
 //public class MapItemSavedData_Mixin {
 //}
 //?}
