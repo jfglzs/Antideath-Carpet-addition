@@ -65,5 +65,8 @@ public class AcaSetting {
 
     @Rule(categories = {ACA, BUGFIX})
     public static boolean mapItemLeakFix = false;
+
+    @Rule(categories = {ACA, BUGFIX})
+    public static boolean lightningMemLeakFix = false;
 }
 

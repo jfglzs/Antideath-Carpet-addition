@@ -36,5 +36,7 @@
   "carpet.rule.justInTimeLoggers.desc": "justInTimeLoggers",
   "carpet.rule.justInTimeLoggersLeastUpdateFreq.name": "asynchronizedLoggersUpdateFreq",
   "carpet.rule.justInTimeLoggersLeastUpdateFreq.desc": "ms",
-  "carpet.rule.mapItemLeakFix.desc": "fix 26.1+ mapItem MemoryLeak"
+  "carpet.rule.mapItemLeakFix.desc": "fix 26.1+ mapItem MemoryLeak",
+  "carpet.rule.lightningMemLeakFix.desc": "fix 26.1+ mapItem MemoryLeak",
+
 }

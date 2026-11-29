@@ -27,6 +27,8 @@
   "carpet.rule.justInTimeLoggers.desc": "开启规则后，服务器主线程卡顿时，会适当加快记录器(logger)的更新速度",
   "carpet.rule.justInTimeLoggersLeastUpdateFreq.name": "即时记录器-最小更新间隔",
   "carpet.rule.justInTimeLoggersLeastUpdateFreq.desc": "单位ms",
-  "carpet.rule.mapItemLeakFix.name": "地图物品内存泄露修复",
-  "carpet.rule.mapItemLeakFix.desc": "修复高版本(26.1+)地图物品导致的内存泄露问题"
+  "carpet.rule.mapItemLeakFix.name": "地图物品内存泄露修复(26.1+)",
+  "carpet.rule.mapItemLeakFix.desc": "修复高版本地图物品导致的内存泄露问题",
+  "carpet.rule.lightningMemLeakFix.name": "闪电内存泄露修复(26.1+)",
+  "carpet.rule.lightningMemLeakFix.desc": "修复高版本闪电可能导致的内存泄露问题"
 }
