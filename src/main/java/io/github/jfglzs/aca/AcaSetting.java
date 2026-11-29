@@ -62,5 +62,8 @@ public class AcaSetting {
 
     @Rule(categories = {ACA, OPTIMIZATION}, options = {"1", "50", "500", "1000"},strict = false)
     public static int justInTimeLoggersLeastUpdateFreq = 1000;
+
+    @Rule(categories = {ACA, BUGFIX})
+    public static boolean mapItemLeakFix = false;
 }
 
