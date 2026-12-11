@@ -41,13 +41,12 @@ public class SerializableChunkData_Mixin {
 
         if (AcaSetting.multiThreadWorldSave) {
             List<BlockPos> blockPos = new ArrayList<>(result);
-            ThreadUtils.parallel(blockPos, 200, bp -> {
+            ThreadUtils.parallel(blockPos, Math.max(1, blockPos.size() / 8), bp -> {
                 for (BlockPos pos : bp) {
                     CompoundTag tag = chunk.getBlockEntityNbtForSaving(pos, level.registryAccess());
                     synchronized (aca$LOCK) {
-                        if (tag != null) {
+                        if (tag != null)
                             be.add(tag);
-                        }
                     }
                 }
             }, ((MinecraftServerAccessor) level.getServer()).asa$getExecutor(), false);

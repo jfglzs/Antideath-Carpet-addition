@@ -8,6 +8,7 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 import java.util.ArrayList;
@@ -45,6 +46,14 @@ public class MinecraftServer_Mixin implements MinecraftServerAccessor {
         }
 
         this.aca$threads.clear();
+    }
+
+    @Inject(
+            method = "onServerExit",
+            at = @At("HEAD")
+    )
+    public void onServerExit(CallbackInfo ci) {
+        aca$executor.shutdownNow();
     }
 
     @Override
